@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>The Ringing of Twilight</title>
+    <link rel="stylesheet" href="chat.css"/>
+    <link rel="stylesheet" href="shared.css"/>
+</head>
+<body>
+    <header id="navBar">
+        <a href="twilight.html" class="navLinks">Game<br>Design</a>
+        <a href="index.html" class="navLinks">Home<br>Page</a>
+    </header>
+
+    <div id="mainSection">
+
+        <div id="submitSection">
+            <h3 class="submitContents" id="submitUsername-label">Username</h3>
+            <input type="text" class="submitContents" id="submitUsername" maxlength="20" placeholder="Username">
+            <h3 class="submitContents" id="submitComment-label">Comment</h3>
+            <textarea class="submitContents" id="submitComment" maxlength="200" placeholder="Comment"></textarea>
+            <div class="submitContents" id="submitButton" onClick="BoxAdd()">Submit</div>
+        </div>
+
+        <div id="messageSection">
+            <h3 id="messageTop">Display your opinions!</h3>
+        </div>
+    </div>
+    <footer id="footer">© 2025 Taylor Simpson</footer>
+
+    <script src="chat.js"></script>
+</body>
+</html>

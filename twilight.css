@@ -1,0 +1,113 @@
+html{
+    height:100%;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    color: rgb(240, 240, 240);
+    font-family: monospace;
+    text-align: center;
+    background: black;
+}
+
+a:has(.level-buttons) {
+    margin: 1rem auto;
+}
+
+.level-buttons {
+    width: 16rem;
+    padding: 2rem 0rem;
+    border-radius: 1rem;
+    color: rgb(240, 240, 240);
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+a:hover {
+    filter: saturate(0.75);
+}
+
+a:active {
+    filter: saturate(0.5);
+}
+
+#card-content {
+    width: 50%;
+    margin: auto auto 4rem;
+}
+
+#card-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 3rem;
+    width: 90%;
+    height: auto;
+    margin: auto auto 3rem;
+}
+
+#card-logo {
+    background-image: url("Images/TwilightLogo_1232px706px.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 90%;
+    aspect-ratio: 616 / 353;
+    border: 5px rgb(200, 255, 255) solid;
+    border-radius: 2px;
+}
+
+#game-link {
+    background-color: aliceblue;
+    color: black;
+    font-size: 1rem;
+    padding: 2rem;
+    border-style: solid;
+    border-width: 0.5rem;
+    border-color: rgb(200, 255, 255);
+    border-radius: 2rem;
+    margin: 3rem auto;
+}
+
+#game-link:hover {
+    filter: brightness(0.75);
+}
+
+#game-link:active {
+    filter: brightness(0.5);
+}
+
+#level-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    max-width: 70rem;
+    margin: 2rem auto 10rem;
+}
+
+#sun-level {
+    background-color: rgb(150, 50, 50);
+}
+
+#hydro-level {
+    background-color: rgb(50, 150, 50);
+}
+
+#cliff-level {
+    background-color: rgb(50, 50, 150);
+}
+
+@media (max-width: 55rem) { 
+    #card-container {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    #card-content {
+        width: 70%;
+    }
+}
